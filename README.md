@@ -42,3 +42,6 @@ Press `c` anytime to close manually.
 
 ## 🖼️ Demo
 - Window shows hand landmarks + gesture name + confidence score
+
+
+⭐ Like this project? Show your support by giving it a star!
